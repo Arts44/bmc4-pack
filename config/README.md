@@ -43,12 +43,13 @@ amendments-1.20-2.2.6.jar              remplace la 2.2.5
 open-parties-and-claims-forge-…        RETIRÉ, des deux côtés
 ```
 
-Simple Voice Chat écoute sur le port UDP **49846**, attribué par
+Simple Voice Chat écoute sur le port UDP **46330** (49846 avant la
+migration MineStrator du 23/11/2026), attribué par
 MineStrator (onglet Accès, description « Simple Voice Chat (UDP) »).
 Il est inscrit dans `config/voicechat/voicechat-server.properties` :
 
 ```properties
-port=49846
+port=46330
 ```
 
 ⚠️ Sans ce port, les joueurs se connectent et le vocal reste muet, sans

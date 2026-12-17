@@ -320,3 +320,12 @@ retirer du pack.
 
 La release v62 est en brouillon. Ni publication ni annonce tant que le test
 de connexion d'Arthur n'est pas passé.
+
+### 17/12/2026 — port du vocal après la migration
+
+Depuis la migration du serveur par MineStrator (23/11/2026, nouvel id
+518423), le port UDP de Simple Voice Chat est **46330**, et non plus
+49846. `config/voicechat/voicechat-server.properties` porte `port=46330`
+sur le serveur ; `config/README.md` est corrigé. La section « Simple
+Voice Chat : le port avant tout » plus haut reste juste sur le principe,
+seul le numéro a changé.
