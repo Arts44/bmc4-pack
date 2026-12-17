@@ -329,3 +329,10 @@ Depuis la migration du serveur par MineStrator (23/11/2026, nouvel id
 sur le serveur ; `config/README.md` est corrigé. La section « Simple
 Voice Chat : le port avant tout » plus haut reste juste sur le principe,
 seul le numéro a changé.
+
+### 17/12/2026 — bilans des guides tenus par le bot, format iPhone
+
+- Les sections « Où on en est » des guides ne sont plus écrites à la main pour les boss : le bot Structure poste et réécrit un message « 📍 Où on en est » en bas de #progression (tous les boss) et des salons Twilight, Aether, extensions de l'Aether, Blue Skies, Cataclysm, Mowzie's, Deeper and Darker, Iron's Spells, #donjons-et-butin et #créatures-et-raids (discord-factions, `bilans.js`). Un message à part, parce que les guides sont signés par CV et qu'un bot ne modifie que ses propres messages.
+- Non suivis par le bot, laissés au texte des guides : Chevaliers Fantômes, Sculpteur, Conjurer, Œil de la Tempête.
+- Tous les blocs de code des guides et du palmarès tiennent en 28 caractères par ligne : au-delà, Discord sur iPhone coupe la ligne et mélange les colonnes.
+- Quark : tri d'inventaire et transfert rapide réactivés (`quark-common.toml`), serveur redémarré.
