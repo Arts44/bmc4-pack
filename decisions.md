@@ -336,3 +336,8 @@ seul le numéro a changé.
 - Non suivis par le bot, laissés au texte des guides : Chevaliers Fantômes, Sculpteur, Conjurer, Œil de la Tempête.
 - Tous les blocs de code des guides et du palmarès tiennent en 28 caractères par ligne : au-delà, Discord sur iPhone coupe la ligne et mélange les colonnes.
 - Quark : tri d'inventaire et transfert rapide réactivés (`quark-common.toml`), serveur redémarré.
+
+### 18/12/2026 — Immersive Portals retiré (v69)
+
+- Avec un shader Oculus actif, Immersive Portals 3.0.7 (dernière version Forge 1.20.1) appelle `glCopyImageSubData` (OpenGL 4.3) ; macOS s'arrête à 4.1 → crash natif sans rapport. Aucun réglage ne l'évite, et le mod est requis des deux côtés.
+- Retiré du serveur (jar dans `/.ai-backups`, snapshot « avant-v69-sans-immersive-portals ») et du pack v69. Portails vanilla ; NetherPortalFix et Passengers Portal Fix restent. Le miroir de Paladin's Furniture redevient décoratif.
